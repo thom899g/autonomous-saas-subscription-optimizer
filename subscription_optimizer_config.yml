@@ -1,0 +1,8 @@
+optimization:
+  budget_threshold: 5000
+  risk_tolerance: medium
+
+data_sources:
+  - Slack
+  - Zoom
+  - Asana
