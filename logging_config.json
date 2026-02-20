@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "handlers": {
+        "file_handler": {
+            "class": "logging.FileHandler",
+            "filename": "subscription_optimizer.log",
+            "level": "DEBUG"
+        }
+    },
+    "root": {
+        "level": "DEBUG",
+        "handlers": ["file_handler"]
+    }
+}
